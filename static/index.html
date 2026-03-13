@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pawctionary</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐶</text></svg>" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <a href="/" class="header-link"><h1>Pawctionary 🐶</h1></a>
+    <p class="subtitle">Learn about dog health topics and veterinary resources.</p>
+  </header>
+
+  <main class="main" id="app">
+    <!-- Home page (default) -->
+    <div id="page-home">
+      <form class="ask-form" id="ask-form">
+        <input
+          type="text"
+          class="ask-input"
+          id="question-input"
+          placeholder="Ask about your dog's health..."
+          autocomplete="off"
+        />
+        <button type="submit" class="ask-button" id="ask-btn">Ask Pawctionary</button>
+      </form>
+
+      <div id="loading" class="loading" hidden>
+        <div class="spinner"></div>
+        <p>Fetching answer...</p>
+      </div>
+
+      <div id="error" class="error-card" hidden></div>
+
+      <div id="answer-card" class="answer-card" hidden>
+        <h2>Answer</h2>
+        <div id="answer-content" class="answer-content"></div>
+      </div>
+    </div>
+
+    <!-- Disclaimer page -->
+    <div id="page-disclaimer" class="page-card" hidden>
+      <h2>Disclaimer</h2>
+      <p>
+        Pawctionary provides informational content only. The information on this website is
+        intended for general educational purposes and should not be considered veterinary advice.
+      </p>
+      <p>
+        The AI-generated responses may be inaccurate, incomplete, or outdated. Pawctionary does
+        not guarantee the accuracy, completeness, or reliability of any information provided.
+      </p>
+      <p>
+        This website is <strong>not</strong> a substitute for professional veterinary care. You
+        should always consult a licensed veterinarian for diagnosis, treatment, or any medical
+        concerns regarding your dog.
+      </p>
+      <p>
+        Pawctionary and its creators are not responsible for any decisions, actions, or outcomes
+        resulting from the use of the information provided on this website.
+      </p>
+      <p>
+        By using Pawctionary, you acknowledge and agree that you use the information at your own
+        risk.
+      </p>
+    </div>
+
+    <!-- Privacy Policy page -->
+    <div id="page-privacy" class="page-card" hidden>
+      <h2>Privacy Policy</h2>
+
+      <h3>Information We Collect</h3>
+      <p>
+        When you use Pawctionary, we collect the question you type into the search input. No
+        personal identifying information (such as name, email, or location) is required to use
+        the service.
+      </p>
+
+      <h3>How We Use Your Data</h3>
+      <p>
+        Your question is sent to an AI provider (Anthropic Claude API) to generate a response.
+        The question and response may be logged for the purpose of improving the service.
+      </p>
+
+      <h3>Data Sharing</h3>
+      <p>
+        We do not sell, trade, or share your data with third parties, except as necessary to
+        provide the service (i.e., sending your question to the Anthropic Claude API).
+      </p>
+
+      <h3>Cookies</h3>
+      <p>Pawctionary does not use cookies or tracking technologies.</p>
+
+      <h3>Changes to This Policy</h3>
+      <p>
+        We may update this Privacy Policy from time to time. Any changes will be reflected on
+        this page.
+      </p>
+
+      <h3>Contact</h3>
+      <p>
+        If you have questions about this Privacy Policy, please contact us at
+        <a href="mailto:contact@pawctionary.com">contact@pawctionary.com</a>.
+      </p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <a href="#disclaimer">Disclaimer</a>
+    <span class="footer-sep">|</span>
+    <a href="#privacy">Privacy Policy</a>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
